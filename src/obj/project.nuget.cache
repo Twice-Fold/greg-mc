@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "94lOwc0lAlE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mkpla\\OneDrive\\Desktop\\projects\\greg-mc\\src\\GregMc.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mkpla\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.5\\microsoft.net.illink.tasks.9.0.5.nupkg.sha512",
+    "C:\\Users\\mkpla\\.nuget\\packages\\spectre.console\\0.49.1\\spectre.console.0.49.1.nupkg.sha512",
+    "C:\\Users\\mkpla\\.nuget\\packages\\spectre.console.cli\\0.49.1\\spectre.console.cli.0.49.1.nupkg.sha512",
+    "C:\\Users\\mkpla\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\9.0.5\\microsoft.netcore.app.runtime.win-x64.9.0.5.nupkg.sha512",
+    "C:\\Users\\mkpla\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\9.0.5\\microsoft.windowsdesktop.app.runtime.win-x64.9.0.5.nupkg.sha512",
+    "C:\\Users\\mkpla\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\9.0.5\\microsoft.aspnetcore.app.runtime.win-x64.9.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
